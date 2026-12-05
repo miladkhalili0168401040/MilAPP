@@ -1,0 +1,29 @@
+name: Validate Expo project
+
+on:
+  push:
+    branches:
+      - fix/expo-sdk54-react-native
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20.19.4
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Check Expo dependencies and project configuration
+        run: npx expo-doctor@latest
+
+      - name: Export Android JavaScript bundle
+        run: npx expo export --platform android
