@@ -1,3 +1,23 @@
 {
-  "expo":{"name":"Milapp","slug":"milapp","version":"0.2.0","orientation":"portrait","userInterfaceStyle":"dark","splash":{"backgroundColor":"#07111f"},"android":{"package":"com.milapp.messenger"},"ios":{"bundleIdentifier":"com.milapp.messenger"}}
+  "expo": {
+    "name": "Milapp",
+    "slug": "milapp",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#07111f"
+    },
+    "android": {
+      "package": "com.milapp.messenger"
+    },
+    "ios": {
+      "bundleIdentifier": "com.milapp.messenger"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a6b6ecb7-3e92-4084-b1a3-e72100dec675"
+      }
+    }
+  }
 }
